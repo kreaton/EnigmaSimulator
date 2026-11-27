@@ -480,3 +480,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Promo video: renders, captures and build tools (large files, kept out of the repo)
+video/
