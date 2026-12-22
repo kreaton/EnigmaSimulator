@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/EnigmaSimulator?style=flat&logo=github&color=yellow)](https://github.com/kreaton/EnigmaSimulator/stargazers)
 
-⭐ If Enigma Simulator earns a place on your machine, [star it on GitHub](https://github.com/kreaton/EnigmaSimulator) — it's free, made by one developer, and stars are how other people find it.
+⭐ If Enigma Simulator earns a place on your machine, [star it on GitHub](https://github.com/kreaton/EnigmaSimulator) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![Enigma Simulator: the Wehrmacht Enigma I / M3, wired letter by letter](images/banner.png)
 
